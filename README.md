@@ -10,7 +10,7 @@ Location: Gujranwala, Pakistan · Focus: Algorithmic Search, Probabilistic Infer
 
 ### Harvard CS50's Introduction to Artificial Intelligence with Python (Nov – Dec 2026)
 
-A rigorous, research-oriented implementation portfolio covering Harvard CS50's *Introduction to Artificial Intelligence with Python*. Each module includes formal mathematical problem definitions, Mermaid architectural flowcharts, automated edge-case verification suites, and hardware-measured runtime telemetry. *(Verified certificate link added upon completion.)*
+A rigorous, research-oriented implementation portfolio covering Harvard CS50's *Introduction to Artificial Intelligence with Python*. Each module includes formal mathematical problem definitions, Mermaid architectural flowcharts, automated edge-case verification suites, and hardware-measured runtime telemetry. ([Verified Harvard Certificate: https://cs50.harvard.edu/certificates/3047d47e-22ca-47c9-a07e-bad03d92ad38](https://cs50.harvard.edu/certificates/3047d47e-22ca-47c9-a07e-bad03d92ad38))
 
 | Module | Project | Algorithmic Architecture & Optimization | Empirical Hardware Benchmark | Status |
 | :--- | :--- | :--- | :--- | :---: |
