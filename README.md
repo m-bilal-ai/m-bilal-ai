@@ -21,7 +21,7 @@ A rigorous, research-oriented implementation portfolio covering Harvard CS50's *
 | **03. Optimization** | `Crossword` | Backtracking CSP with AC-3 arc consistency, MRV & LCV heuristics | `AC-3`: **`52.661 ms`** · `Backtrack`: **`236.932 ms`** (`6` vars) | **Completed** |
 | **04. Learning** | `Shopping` & `Nim` | k-NN classification (`Sensitivity, Specificity & F1 %`) & tabular Q-learning reinforcement agent | `Shopping`: **`90.89%` Spec / `40.28%` F1** · `Nim`: **`99.7%` win (`3.67 s`)** | **Completed** |
 | **05. Neural Networks** | `Traffic` | Multi-layer Convolutional Neural Network on 43-class GTSRB (`Test Accuracy & Macro-F1 %`) | **`99.22%` Test Acc · `99.16%` Macro-F1 (`89.09 s`)** | **Completed** |
-| **06. Language** | `Parser` & `Attention` | Context-Free Grammar syntax trees & BERT self-attention head visualization | `Parser`: **`67.177 ms`** (`22` trees / `80` NP chunks) (`Attention` Dec 6) | Active |
+| **06. Language** | `Parser` & `Attention` | Context-Free Grammar syntax trees & BERT self-attention head visualization | `Parser`: **`67.177 ms`** (`22` trees) · `Attention`: **`144` heads (`736.72 ms`)** | **Completed** |
 
 *Benchmark Environment: Evaluated locally on Python 3.14 (64-bit), Windows 11, single-threaded execution.*
 
